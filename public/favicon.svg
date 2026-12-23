@@ -14,30 +14,32 @@
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="512" height="512" rx="64" ry="64" fill="url(#bg)"/>
-  <rect width="512" height="512" rx="64" ry="64" fill="url(#cloud1)"/>
-  <rect width="512" height="512" rx="64" ry="64" fill="url(#cloud2)"/>
-  <rect x="108" y="106" width="60" height="300" fill="#141418"/>
-  <path fill="#141418" fill-rule="evenodd" d="
-    M 204 106
-    H 322
-    C 380 106 414 134 414 184
-    C 414 216 395 240 366 249
-    C 402 258 424 286 424 324
-    C 424 377 386 406 324 406
-    H 204
-    Z
-    M 264 156
-    V 226
-    H 316
-    C 341 226 354 213 354 191
-    C 354 169 341 156 316 156
-    Z
-    M 264 273
-    V 356
-    H 320
-    C 349 356 363 342 363 314
-    C 363 287 349 273 320 273
-    Z
-  "/>
+  <circle cx="256" cy="256" r="256" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="256" fill="url(#cloud1)"/>
+  <circle cx="256" cy="256" r="256" fill="url(#cloud2)"/>
+  <g transform="translate(256 256) scale(0.84) translate(-256 -256)">
+    <rect x="106" y="106" width="60" height="300" fill="#141418"/>
+    <path fill="#141418" fill-rule="evenodd" d="
+      M 202 106
+      H 320
+      C 378 106 412 134 412 184
+      C 412 216 393 240 364 249
+      C 400 258 422 286 422 324
+      C 422 377 384 406 322 406
+      H 202
+      Z
+      M 262 156
+      V 226
+      H 314
+      C 339 226 352 213 352 191
+      C 352 169 339 156 314 156
+      Z
+      M 262 273
+      V 356
+      H 318
+      C 347 356 361 342 361 314
+      C 361 287 347 273 318 273
+      Z
+    "/>
+  </g>
 </svg>
