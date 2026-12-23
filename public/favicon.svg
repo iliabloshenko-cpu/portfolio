@@ -1,8 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <rect width="512" height="512" fill="#E6D9CB"/>
-  <!-- Forward-slanted '/' or clean vertical? Let's do ultra-clean tight vertical IB using Inter Tight proportions -->
-  <rect x="108" y="106" width="60" height="300" fill="#161615"/>
-  <path fill="#161615" fill-rule="evenodd" d="
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BDCBFF"/>
+      <stop offset="52%" stop-color="#D7E0FF"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <radialGradient id="cloud1" cx="22%" cy="16%" r="58%">
+      <stop offset="0%" stop-color="#A8B9FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#A8B9FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cloud2" cx="84%" cy="80%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="64" ry="64" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="64" ry="64" fill="url(#cloud1)"/>
+  <rect width="512" height="512" rx="64" ry="64" fill="url(#cloud2)"/>
+  <rect x="108" y="106" width="60" height="300" fill="#141418"/>
+  <path fill="#141418" fill-rule="evenodd" d="
     M 204 106
     H 322
     C 380 106 414 134 414 184
