@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#E6D9CB"/>
+  <!-- Forward-slanted '/' or clean vertical? Let's do ultra-clean tight vertical IB using Inter Tight proportions -->
+  <rect x="108" y="106" width="60" height="300" fill="#161615"/>
+  <path fill="#161615" fill-rule="evenodd" d="
+    M 204 106
+    H 322
+    C 380 106 414 134 414 184
+    C 414 216 395 240 366 249
+    C 402 258 424 286 424 324
+    C 424 377 386 406 324 406
+    H 204
+    Z
+    M 264 156
+    V 226
+    H 316
+    C 341 226 354 213 354 191
+    C 354 169 341 156 316 156
+    Z
+    M 264 273
+    V 356
+    H 320
+    C 349 356 363 342 363 314
+    C 363 287 349 273 320 273
+    Z
+  "/>
+</svg>
